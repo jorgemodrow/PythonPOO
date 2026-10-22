@@ -1,3 +1,5 @@
+from rich import inspect
+
 class ContaBancaria:
     """
     Cria uma conta bancária com ID, nome do titular e saldo.
@@ -30,3 +32,5 @@ conta1.sacar(80)
 conta1.depositar(800)
 conta1.sacar(80)
 print(conta1)
+
+inspect(conta1)

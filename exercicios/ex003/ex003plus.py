@@ -45,7 +45,7 @@ while True:
     opcao = int(input("Digite sua opção: "))
 
     if opcao == 1:
-        conta1.__getstate__()
+        print(conta1.__getstate__())
     elif opcao == 2:
         print(conta1)
     elif opcao == 3:

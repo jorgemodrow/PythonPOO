@@ -26,9 +26,9 @@ class Churrasco:
         print(f"Analisando {self.titulo} com {self.quant} convidados")
         print("Cada participante comerá 0.4Kg e cada Kg custa R$ 82.40")
         
-        print(f"Recomendo comprar {self.calcular_qtd_carne():.3f}Kg de carne")
-        print(f"O custo total será de R$ {self.calcular_custo_total():.2f}")
-        print(f"Cada pessoa pagará R$ {self.calcular_custo_individual():.2f} para participar")
+        print(f"Recomendo comprar {self.calcular_qtd_carne():.1f}Kg de carne")
+        print(f"O custo total será de R$ {self.calcular_custo_total():,.2f}")
+        print(f"Cada pessoa pagará R$ {self.calcular_custo_individual():,.2f} para participar")
 
 c1 = Churrasco("Niver do Jorge", 10)
 c1.analisar()

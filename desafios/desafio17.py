@@ -1,8 +1,5 @@
 from rich import print
 from rich.panel import Panel
-from rich.rule import Rule
-from rich.text import Text
-from rich.console import Group
 
 class Produto:
     """

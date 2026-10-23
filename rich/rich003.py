@@ -7,6 +7,6 @@ tabela.add_column("Nome", justify="right")
 tabela.add_column("Preço")
 
 tabela.add_row("Lápis", "R$ 1,50")
-tabela.add_row("Borracha", "R$ 5,00")
+tabela.add_row("Borracha", "[green]R$ 5,00[/]")
 
 print(tabela)
